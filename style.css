@@ -129,6 +129,8 @@ h2 {
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
@@ -145,9 +147,19 @@ h2 {
     margin-bottom: 20px;
 }
 
+.project-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
 .project-links {
     display: flex;
     gap: 15px;
+    margin-top: auto;
 }
 
 .project-links a {
