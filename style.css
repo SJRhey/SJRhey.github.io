@@ -150,7 +150,7 @@ h2 {
 .project-card img {
     display: block;
     width: 100%;
-    aspect-ratio: 16/9;
+    aspect-ratio: 16/13;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 20px;
