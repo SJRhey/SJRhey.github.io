@@ -53,6 +53,7 @@ header nav {
     font-size: 1.5rem;
     font-weight: bold;
     color: var(--primary-color);
+    align-self: left;
 }
 
 .nav-links {
@@ -154,15 +155,17 @@ h2 {
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 20px;
+    align-self: center;
 }
 
 .project-card img.dungeon-crawler-img {
     display: block;
     width: 100%;
-    aspect-ratio: 16/9;
+    aspect-ratio: 17/9;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 20px;
+    align-self: center;
 }
 
 .project-links {
@@ -188,6 +191,7 @@ h2 {
     flex-wrap: wrap; /* Allows tag to wrap to the next line if there are many */
     gap: 10px;
     margin-bottom: 20px;
+    margin-top: auto; /* Pushes the tech stack to the bottom of the card */
 }
 
 /* Contact Section */
